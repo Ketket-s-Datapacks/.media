@@ -1,4 +1,4 @@
-﻿# Ketket Datapack Media
+# Ketket Datapack Media
 
 This repository stores shared public media assets for the Ketket datapack ecosystem.
 
@@ -13,26 +13,34 @@ Use this repository for images that need stable public links, such as:
 
 ## Structure
 
-Each finished datapack has its own top-level folder:
+Each datapack's assets live in a top-level folder named after its source repository:
 
 - datapack-better-cauldrons
 - datapack-better-hanging-signs
+- datapack-crops-drop-xp
 - datapack-mannequins
 - datapack-display-cases
 - datapack-easy-coords
 - datapack-furnicraft
 - datapack-graves
+- datapack-mobs-sit-cushions
 - datapack-player-shops
 - datapack-quick-shulker-boxes
 - datapack-silk-fortune-switch
 - datapack-stackraft
 - datapack-totem-refill
+- datapack-wolf-backpack
 
-Each datapack folder contains:
+Datapack folders can contain:
 
 - screenshots/
 - banners/
 - icons/
 - thumbnails/
+- gif/
+
+The `datapack-other/` folder holds assets shared across projects.
 
 You can upload images into these folders and use the GitHub raw links wherever public image hosting is needed.
+
+MP4 videos are stored with Git LFS. Run `git lfs pull` in this repository to download the original videos after cloning.
